@@ -10,6 +10,12 @@ For testing, I used **easy, medium, and hard Sudoku puzzles** taken from the Kag
 
 Benchmarking scripts (`benchmark.py` + helpers) measure execution times and save results in JSON.
 
+## Website (GitHub Pages)
+
+`web/` is a static website that solves a Sudoku from a photo or typed input, entirely in the browser (photos never leave the device). Grid detection uses OpenCV.js, digit reading uses Tesseract.js, and solvers can be switched.
+
+See **[web/README.md](web/README.md)** for how it works, how to add solvers or pipelines.
+
 ## Contributors
 
 - Mithil Pechimuthu

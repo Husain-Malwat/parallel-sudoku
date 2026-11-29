@@ -1,0 +1,13 @@
+# --- Website (web/) generated files ---
+web/node_modules/
+web/.npm-cache/
+web/dist/
+web/public/vendor/
+
+# --- OS / editor / local ---
+.DS_Store
+.vscode/
+.idea/
+*.log
+.env
+.env.*
